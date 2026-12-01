@@ -19,7 +19,7 @@ lockfile = true
 # dependency. `mise up` still works for a deliberate out-of-band bump; read
 # the diff.
 [tools]
-bun = "1.4.4"
+bun = "1.4.5"
 gitleaks = "8.30.1"
 lychee = "0.24.2"
 prek = "0.5.11"
@@ -28,7 +28,7 @@ prek = "0.5.11"
 # same PR. The action validates `version:`
 # against a list baked into its own release, so a zizmor bump can also need
 # an action bump; if Renovate's PR fails on "Unknown version", that is why.
-zizmor = "1.32.0"
+zizmor = "1.33.1"
 # Used by `mise run lint`. actionlint shells out to shellcheck for the
 # `run:` blocks in workflows, and silently skips that half if shellcheck is
 # missing, so shellcheck is pinned here too rather than left to the host.
