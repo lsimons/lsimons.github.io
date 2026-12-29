@@ -19,10 +19,10 @@ lockfile = true
 # dependency. `mise up` still works for a deliberate out-of-band bump; read
 # the diff.
 [tools]
-bun = "1.4.5"
+bun = "1.5.0"
 gitleaks = "8.30.1"
 lychee = "0.24.2"
-prek = "0.6.1"
+prek = "0.6.2"
 # Used by `mise run audit`; must match `version:` in the workflow's zizmor
 # job. Renovate bumps both with the same 7-day wait, so they land in the
 # same PR. The action validates `version:`
@@ -55,7 +55,7 @@ shellcheck = "0.12.0"
 # Renovate bumps `version` in this inline table like any other pin. It
 # does not know about the signer identity: if its PR fails at `mise lock`,
 # update the identity as described above.
-osv-scanner = { version = "2.7.1", slsa_signer_identity = "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0", slsa_signer_issuer = "https://token.actions.githubusercontent.com" }
+osv-scanner = { version = "2.8.1", slsa_signer_identity = "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0", slsa_signer_issuer = "https://token.actions.githubusercontent.com" }
 
 # Deliberately NOT --frozen-lockfile: this is the task you run while
 # actually changing dependencies, and it is allowed to update bun.lock.
